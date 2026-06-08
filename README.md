@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | MERN Stack | Next.js | TypeScript</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0057A8&center=true&vCenter=true&width=435&lines=Full+Stack+MERN+Developer;Next.js+%7C+TypeScript+Expert;Building+Modern+Web+Apps;Open+to+Remote+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0057A8&center=true&vCenter=true&width=435&lines=Full+Stack+MERN+Developer;Next.js+%7C+TypeScript+Expert;Building+Modern+Web+Apps;Open+to+Remote+Opportunities" alt="Typing SVG" />
 </p>
 
 ---
@@ -53,11 +53,17 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadhasnain3031&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadhasnain3031&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhasnain3031&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadhasnain3031&theme=tokyonight" />
+  &nbsp;
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muhammadhasnain3031&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadhasnain3031&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -65,18 +71,18 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hasnain-3ab7a63b5">
+  <a href="https://www.linkedin.com/in/muhammad-hasnain-3ab7a63b5" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/muhammadhasnain3031">
+  &nbsp;
+  <a href="https://github.com/muhammadhasnain3031" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://smilecare-dental-three.vercel.app">
+  &nbsp;
+  <a href="https://smilecare-dental-three.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0057A8?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=muhammadhasnain3031&color=0057A8&style=flat-square&label=Profile+Views" />
