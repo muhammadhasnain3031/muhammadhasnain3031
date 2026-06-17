@@ -1,41 +1,51 @@
-<h1 align="center">Hi 👋, I'm Muhammad Hasnain</h1>
-<h3 align="center">Full Stack Developer | MERN Stack | Next.js | TypeScript</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0057A8&center=true&vCenter=true&width=435&lines=Full+Stack+MERN+Developer;Next.js+%7C+TypeScript+Expert;Building+Modern+Web+Apps;Open+to+Remote+Opportunities" alt="Typing SVG" />
-</p>
+# Hi 👋, I'm Muhammad Hasnain
+
+### Full Stack Developer | MERN Stack | Next.js | TypeScript
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Next.js+%26+TypeScript+Specialist;Building+Real+Production+Apps;Turning+Coffee+into+Code+%E2%98%95" alt="Typing SVG" />
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 Currently working on **SmileCare Dental Website**
-- 🌱 Learning **Advanced TypeScript & AWS**
-- 💼 Open to **Junior to Mid-Level Full Stack roles**
-- 📍 Based in **Sargodha, Pakistan**
+- 🔭 Currently building **production-grade web applications** with Next.js & MERN
+- 🌱 Learning **Advanced TypeScript, System Design & AWS**
+- 💼 Open to **Junior to Mid-Level Full Stack roles** & freelance projects
+- 📍 Based in **Sargodha, Pakistan** — serving clients worldwide
+- 💬 Ask me about **React, Next.js, Node.js, MongoDB, TypeScript**
 - ⚡ Fun fact: I turn coffee into code ☕
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+**Backend**
 
-### Tools
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Tools & Platforms**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
@@ -43,47 +53,43 @@
 
 | Project | Description | Tech | Live |
 |---------|-------------|------|------|
-| 🦷 **SmileCare Dental** | Modern dental clinic website with 17 services, appointment booking & before/after slider | Next.js 14, TypeScript, Tailwind | [Live Demo](https://smilecare-dental-three.vercel.app) |
-| 🏥 **Medicare Pro** | Healthcare management platform | TypeScript | [GitHub](https://github.com/muhammadhasnain3031/medicare-pro) |
-| 🛒 **MERN Ecommerce** | Full-stack ecommerce platform with cart, auth & payments | MERN Stack | [GitHub](https://github.com/muhammadhasnain3031/MERN-Ecommerce-Platform) |
-| 🏪 **Sultan Elite Shop** | React inventory management system | React, JavaScript | [GitHub](https://github.com/muhammadhasnain3031/sultan-elite-shop) |
+| 🏥 **MediCare Pro** | AI-powered Hospital Management SaaS — multi-tenant, 8 role dashboards, telemedicine, EMR | Next.js, TypeScript, MongoDB, AI | [Live](https://medicare-pro-green.vercel.app) |
+| 🦷 **SmileCare Dental** | Modern dental clinic platform — 17 services, appointment booking, before/after slider | Next.js 14, TypeScript, Tailwind | [Live](https://smilecare-dental-three.vercel.app) |
+| 🛒 **MERN E-Commerce** | Full-stack e-commerce — cart, secure checkout, JWT auth, admin dashboard | MERN Stack, Redux | [Live](https://mern-ecommerce-platform-fui5.vercel.app) |
+| 📦 **Sultan Elite Shop** | React-based inventory management system with product tracking | React, JavaScript | [Live](https://sultan-elite-shop-rhhs.vercel.app) |
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadhasnain3031&theme=tokyonight" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadhasnain3031&theme=tokyonight" />
-  &nbsp;
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muhammadhasnain3031&theme=tokyonight" />
-</p>
+![Muhammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=muhammadhasnain3031&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadhasnain3031&theme=tokyonight&hide_border=true" />
-</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=muhammadhasnain3031&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhasnain3031&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hasnain-3ab7a63b5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/muhammadhasnain3031" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://smilecare-dental-three.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0057A8?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhammadhasnain3031&color=0057A8&style=flat-square&label=Profile+Views" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hasnain-dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muhammadhasnain3031-github-io.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhasnain3031@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=muhammadhasnain3031&color=2563eb&style=for-the-badge)
+
+**⭐ From [Muhammad Hasnain](https://github.com/muhammadhasnain3031) — Let's build something amazing together!**
+
+</div>
