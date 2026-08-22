@@ -12,38 +12,42 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently engineering **Backend AI Systems & Production-Grade Web Apps**
+- 🔭 Currently engineering **production-grade web applications & Backend AI systems**
 - 🌱 Deep diving into **System Design, Advanced DevOps (Docker), & LLM Orchestration**
-- 💼 Actively interviewing for **Junior to Mid-Level Full Stack & Backend Roles**
+- 💼 Actively interviewing for **Junior to Mid-Level Full Stack & Backend roles**
 - 🛠️ Merged PRs in Open Source LLM orchestration engines (Added OpenRouter support)
 - 📍 Based in **Sargodha, Pakistan** — Open to worldwide remote opportunities
-- ⚡ Fun fact: I balance structured engineering with fast-paced product delivery ☕
+- ⚡ Fun fact: I turn coffee into production-ready code ☕
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+![React](https://shields.io)
+![Next.js](https://shields.io)
+![TypeScript](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![JavaScript](https://shields.io)
+![Redux](https://shields.io)
 
 **Backend & Databases**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://shields.io)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-**AI & DevOps Tools**
+![Node.js](https://shields.io)
+![Express.js](https://shields.io)
+![PostgreSQL](https://shields.io)
+![MongoDB](https://shields.io)
+![JWT](https://shields.io)
+
+**Tools & DevOps Platforms**
+
 ![Docker](https://shields.io)
-![Groq AI](https://shields.io)
-![OpenAI](https://shields.io)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+![Vercel](https://shields.io)
+![Postman](https://shields.io)
 
 ---
 
@@ -51,14 +55,16 @@
 
 | Project | Description | Tech | Live |
 |---------|-------------|------|------|
-| 🏥 **MediCare Pro** | Multi-tenant Hospital SaaS — 8 role dashboards, telemedicine (WebRTC), drug checker | Next.js, TypeScript, MongoDB, Groq AI | [Live](https://medicare-pro-green.vercel.app) |
-| 🤖 **a2-tasks-api** | Layered Tasks CRUD API with Groq AI task-summarization & async PDF report tracking | Node.js, Express, PostgreSQL, Docker | [GitHub](https://github.com/muhammadhasnain3031) |
-| 🔐 **FlyRank Auth** | Secure API with Supabase Auth covering JWT-routes & interactive Swagger UI docs | Node.js, Express, Supabase, Swagger | [GitHub](https://github.com/muhammadhasnain3031) |
-| 🦷 **SmileCare Dental** | Modern dental clinic platform — 17 specialties with an interactive booking flow | Next.js 14, TypeScript, Tailwind | [Live](https://smilecare-dental-three.vercel.app) |
+| 🏥 **MediCare Pro** | Multi-tenant Hospital SaaS — 8 role dashboards, telemedicine (WebRTC), Groq AI drug-interaction checker | Next.js, TypeScript, MongoDB, Groq AI | [Live](https://vercel.app) |
+| 🤖 **a2-tasks-api** | Layered Tasks CRUD API with Groq AI task-summarization & async PDF report tracking | Node.js, Express, PostgreSQL, Docker | [GitHub](https://github.com) |
+| 🔐 **FlyRank Auth** | Secure API with Supabase Auth covering JWT-routes & interactive Swagger UI docs | Node.js, Express, Supabase, Swagger | [GitHub](https://github.com) |
+| 🦷 **SmileCare Dental** | Modern dental clinic platform — 17 specialties with an interactive booking flow | Next.js 14, TypeScript, Tailwind | [Live](https://vercel.app) |
+| 🛒 **MERN E-Commerce** | Full-stack e-commerce — cart, secure checkout, JWT auth, admin dashboard | MERN Stack, Redux | [Live](https://vercel.app) |
 
 ---
 
 ## 🛠️ Open Source Contributions
+
 - **EGC — LLM Orchestration Engine**: Added OpenRouter model routing support (7 new model mappings — DeepSeek, Qwen, Llama) with fallback chains. Merged after formal CodeRabbit and SonarCloud review.
 
 ---
@@ -67,9 +73,11 @@
 
 <div align="center">
 
-![Muhammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=muhammadhasnain3031&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Muhammad's GitHub stats](https://vercel.app)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=muhammadhasnain3031&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://demolab.com)
+
+![Top Langs](https://vercel.app)
 
 </div>
 
@@ -79,8 +87,18 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hasnain-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muhammadhasnain3031-github-io.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhasnain3031@gmail.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Portfolio](https://shields.io)](https://vercel.app)
+[![Email](https://shields.io)](mailto:muhammadhasnain3031@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com)
+
+**⭐ From [Muhammad Hasnain](https://github.com) — Let's build something amazing together!**
 
 </div>
