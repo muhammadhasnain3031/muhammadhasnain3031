@@ -366,7 +366,7 @@ PNY Trainings, Sargodha • 2025 – 2026
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://muhammadhasnain3031-githubio.vercel.app">
+<a href="https://muhammadhasnain3031-github-io.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" />
 </a>
 
