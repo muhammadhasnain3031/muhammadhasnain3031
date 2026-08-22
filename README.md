@@ -16,7 +16,7 @@
 <br/>
 
 <p>
-  <a href="https://muhammadhasnain3031-githubio.vercel.app">
+  <a href="https://muhammadhasnain3031-github.io.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/muhammad-hasnain-dev">
