@@ -55,7 +55,7 @@
 
 | Project | Description | Tech | Live |
 |---------|-------------|------|------|
-| 🏥 **MediCare Pro** | Multi-tenant Hospital SaaS — 8 role dashboards, telemedicine (WebRTC), Groq AI drug-interaction checker | Next.js, TypeScript, MongoDB, Groq AI | [Live](https://vercel.app) |
+| 🏥 **MediCare Pro** | Multi-tenant Hospital SaaS — 8 role dashboards, telemedicine (WebRTC), Groq AI drug checker | Next.js, TypeScript, MongoDB, Groq AI | [Live](https://vercel.app) |
 | 🤖 **a2-tasks-api** | Layered Tasks CRUD API with Groq AI task-summarization & async PDF report tracking | Node.js, Express, PostgreSQL, Docker | [GitHub](https://github.com) |
 | 🔐 **FlyRank Auth** | Secure API with Supabase Auth covering JWT-routes & interactive Swagger UI docs | Node.js, Express, Supabase, Swagger | [GitHub](https://github.com) |
 | 🦷 **SmileCare Dental** | Modern dental clinic platform — 17 specialties with an interactive booking flow | Next.js 14, TypeScript, Tailwind | [Live](https://vercel.app) |
